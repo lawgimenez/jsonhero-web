@@ -80,7 +80,7 @@
     "@types/ua-parser-js": "^0.7.36",
     "concurrently": "^7.0.0",
     "esbuild-visualizer": "^0.3.1",
-    "jest": "^27.4.7",
+    "jest": "^30.4.2",
     "miniflare": "^2.11.0",
     "patch-package": "^6.4.7",
     "rimraf": "^3.0.2",
